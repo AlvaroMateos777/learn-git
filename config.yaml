@@ -1,0 +1,4 @@
+# Lista de alumnos del grupo. Cada uno añade únicamente su entrada.
+alumnos:
+  - nombre: Alvaro Mateos
+    email: 9508153@alumnos.ufv.es
